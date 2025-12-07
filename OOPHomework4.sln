@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkerTeamApp", "WorkerTeamApp\WorkerTeamApp.csproj", "{E70070A2-575C-481D-BCFD-9B9647D62E97}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CurrencyConverterApp", "CurrencyConverterApp\CurrencyConverterApp.csproj", "{01D4743A-07B1-47DE-BDE9-D9457A6B4EDF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeographySystemApp", "GeographySystemApp\GeographySystemApp.csproj", "{C0062A7F-CD5D-4A87-8133-C00CAF20F47D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductManagerMauiApp", "ProductManagerMauiApp\ProductManagerMauiApp.csproj", "{E4625308-ECB2-44FF-9304-756F3C1AC251}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E70070A2-575C-481D-BCFD-9B9647D62E97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E70070A2-575C-481D-BCFD-9B9647D62E97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E70070A2-575C-481D-BCFD-9B9647D62E97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E70070A2-575C-481D-BCFD-9B9647D62E97}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01D4743A-07B1-47DE-BDE9-D9457A6B4EDF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01D4743A-07B1-47DE-BDE9-D9457A6B4EDF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01D4743A-07B1-47DE-BDE9-D9457A6B4EDF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01D4743A-07B1-47DE-BDE9-D9457A6B4EDF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C0062A7F-CD5D-4A87-8133-C00CAF20F47D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0062A7F-CD5D-4A87-8133-C00CAF20F47D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0062A7F-CD5D-4A87-8133-C00CAF20F47D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0062A7F-CD5D-4A87-8133-C00CAF20F47D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4625308-ECB2-44FF-9304-756F3C1AC251}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4625308-ECB2-44FF-9304-756F3C1AC251}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4625308-ECB2-44FF-9304-756F3C1AC251}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{E4625308-ECB2-44FF-9304-756F3C1AC251}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4625308-ECB2-44FF-9304-756F3C1AC251}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3CE3ADF0-E6EE-48A2-8234-9CCDDE507BA9}
+	EndGlobalSection
+EndGlobal

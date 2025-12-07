@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ProductManagerMauiApp.MainPage"
+             Title="Товари">
+
+
+
+    <ScrollView>
+        <VerticalStackLayout Padding="10" Spacing="10">
+            <Border Stroke="DarkBlue" StrokeThickness="1" StrokeShape="RoundRectangle 10">
+                <VerticalStackLayout Spacing="10">
+
+                    <Label Text=" Додати новий товар" FontAttributes="Bold" FontSize="18"/>
+
+                    <Entry x:Name="NameEntry" Placeholder="Назва"/>
+                    <Entry x:Name="PriceEntry" Placeholder="Ціна"/>
+                    <Entry x:Name="CountryEntry" Placeholder="Країна"/>
+                    <Entry x:Name="DescriptionEntry" Placeholder="Опис"/>
+
+                    <Picker x:Name="TypePicker" Title="Тип товару">
+                        <Picker.Items>
+                            <x:String>Їжа</x:String>
+                            <x:String>Книга</x:String>
+                        </Picker.Items>
+                    </Picker>
+
+                    <VerticalStackLayout x:Name="FoodStack" IsVisible="False" Spacing="5">
+                        <Entry x:Name="QuantityEntry" Placeholder="Кількість"/>
+                        <Entry x:Name="UnitEntry" Placeholder="Одиниця виміру"/>
+                        <Entry x:Name="ShelfLifeEntry" Placeholder="Термін придатності (днів)"/>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout x:Name="BookStack" IsVisible="False" Spacing="5">
+                        <Entry x:Name="PagesEntry" Placeholder="Кількість сторінок"/>
+                        <Entry x:Name="PublisherEntry" Placeholder="Видавництво"/>
+                        <Entry x:Name="AuthorsEntry" Placeholder="Автори"/>
+                    </VerticalStackLayout>
+
+                    <Button Text="Додати товар" Clicked="AddProduct_Clicked"/>
+
+                </VerticalStackLayout>
+            </Border>
+
+            
+            <CollectionView x:Name="ProductsCollection"
+                ItemsSource="{Binding Products}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Border Margin="5" Stroke="DarkBlue" StrokeThickness="1" StrokeShape="RoundRectangle 5" Padding="-1">
+
+                            <Grid ColumnDefinitions="2*, 1*, 4*">
+
+                                <Border Grid.Column="1" Stroke="DarkBlue" StrokeThickness="1">
+                                </Border>
+
+                                <Label Grid.Column="0"
+                           Text="{Binding Name}"
+                           FontAttributes="Bold"
+                           Padding="10"/>
+
+                                <Label Grid.Column="1"
+                           Text="{Binding Type}"
+                           HorizontalOptions="Center"
+                           Padding="10"/>
+
+                                <Label Grid.Column="2"
+                           Text="{Binding FullDescription}"
+                           LineBreakMode="WordWrap"
+                           Padding="10"/>
+
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+
+            <Button Text="Видалити останній товар"
+                    Clicked="RemoveProduct_Clicked"
+                    BackgroundColor="#ff6666"
+                    TextColor="White"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
